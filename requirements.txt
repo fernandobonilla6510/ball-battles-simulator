@@ -1,0 +1,5 @@
+pygame>=2.6.1
+moviepy>=1.0.3
+numpy>=1.24.0
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
